@@ -15,13 +15,13 @@ I'm Lenny, a Computer Science student at the Catholic University of Eastern Afri
 -->
 ## Now
 
-<sub>Updated 26 Nov 2026</sub>
+<sub>Updated 6 Dec 2026</sub>
 
-- **Shipped** — [Allenet Bakers](https://allenetbakers.vercel.app): full rebrand and website for a custom-cake bakery
-- **Launching** — [Saka](https://sakahapa.app) in a soft launch with professionals first, and building its Android app
-- **Relaunched** — [Akibora](https://www.smartchama.tech), SmartChama rebuilt for web and Android on one database
-- **Building** — two client products, Atrium and Planwright
-- **Studying** — for December exams: AI, statistics, computer architecture, OOP and cloud computing
+- **Shipped** — [Idea Quest](https://idea-quest-ruddy.vercel.app), the event-day game for the Youth AI & Innovation Pitchathon in Mombasa
+- **Shipping** — [Saka](https://sakahapa.app) now speaks Kiswahili and Gĩkũyũ, with email-code and Google sign-in, more trades and working hours
+- **Polishing** — [Akibora](https://www.smartchama.tech): 6-digit email codes, a clearer sign-up and new illustrations on web and Android
+- **Fresh** — 17 new cakes in the [Allenet Bakers](https://allenetbakers.vercel.app) gallery
+- **Studying** — December exams: AI, statistics, computer architecture, OOP and cloud computing
 
 ## Selected work
 
@@ -56,6 +56,8 @@ Finding a plumber, electrician, salon or mechanic you can trust in Nairobi usual
 - Database rebuilt from scratch in Nov 2026, with the trust rules enforced in Postgres: nobody can verify themselves or edit their own ratings, and reviews only follow completed jobs
 - Free OpenStreetMap maps, and locations rounded to about 1 km for privacy
 - A 1–2 MB Android app on the same database as the website, for phones with little storage
+- The whole site in English, Kiswahili and Gĩkũyũ (beta); sign in with a 6-digit email code, a password or Google
+- 26 more everyday trades, plus bakeries, home help and pets; before-and-after photos on a pro's work
 
 **Hardest part:** finding skilled providers and checking them before they're approved, because the marketplace is only as good as the people on it.
 </details>
@@ -225,6 +227,8 @@ Camping gear, Kenyan campsites and guided trips, with an inquiry basket sent ove
 </tr>
 </table>
 
+<sub>Also: **[Idea Quest](https://idea-quest-ruddy.vercel.app)**, a story game that walked teen squads through an AI pitchathon in Mombasa (seven Kenyan heroes, six missions, works offline, live host dashboard).</sub>
+
 <sub>And **[this portfolio](https://kidavi.me)** ([code](https://github.com/chillyreward/DunePortfolio)): my site, built on an original design system inspired by Frank Herbert's *Dune*, sand by day and Giedi Prime by night.</sub>
 
 ## Being built
@@ -232,6 +236,8 @@ Camping gear, Kenyan campsites and guided trips, with an inquiry basket sent ove
 <sub>Work in progress. Most of these repositories are private, so they don't show on my profile; <a href="mailto:lennykidavik@gmail.com?subject=Walkthrough%20request">ask me for a walkthrough</a>.</sub>
 
 **Saka for Android** — a 1–2 MB app that opens Saka full-screen and shares the website's database, for phones with little storage.
+
+**[SakaKeja](https://github.com/chillyreward/Sakakeja)** — university group project: an off-campus hostel finder for students, Python backend on MySQL.
 
 <table>
 <tr>
