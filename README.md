@@ -15,12 +15,12 @@ I'm Lenny, a Computer Science student at the Catholic University of Eastern Afri
 -->
 ## Now
 
-<sub>Updated 6 Dec 2026</sub>
+<sub>Updated 21 Dec 2026</sub>
 
+- **Redesigned** — [Sucre Bushworks](https://sucre-bushworks.vercel.app), the [Gĩkũyũ Translator](https://gikuyu-translate.vercel.app) and [Oppolia](https://oppoliakenya.co.ke) got a fresh look this month
+- **Built** — Atrium, a Kenyan property advisory web app, is feature complete and has a new design
 - **Shipped** — [Idea Quest](https://idea-quest-ruddy.vercel.app), the event-day game for the Youth AI & Innovation Pitchathon in Mombasa
-- **Shipping** — [Saka](https://sakahapa.app) now speaks Kiswahili and Gĩkũyũ, with email-code and Google sign-in, more trades and working hours
-- **Polishing** — [Akibora](https://www.smartchama.tech): 6-digit email codes, a clearer sign-up and new illustrations on web and Android
-- **Fresh** — 17 new cakes in the [Allenet Bakers](https://allenetbakers.vercel.app) gallery
+- **Polishing** — [Akibora](https://www.smartchama.tech) and [Saka](https://sakahapa.app)
 - **Studying** — December exams: AI, statistics, computer architecture, OOP and cloud computing
 
 ## Selected work
@@ -246,7 +246,7 @@ Camping gear, Kenyan campsites and guided trips, with an inquiry basket sent ove
 <img src="./assets/work/atrium.svg" width="100%" alt="Atrium: survey contour lines around a courtyard plan">
 
 ### Atrium
-<sub>Client · In progress</sub>
+<sub>Client · Built, redesigned Dec 2026</sub>
 
 Property advisory web app for a Kenyan client, priced in KES.
 
@@ -267,7 +267,7 @@ Property advisory web app for a Kenyan client, priced in KES.
 <img src="./assets/work/planwright.svg" width="100%" alt="Planwright: a floor plan on a millimetre grid">
 
 ### Planwright
-<sub>Client · In progress</sub>
+<sub>Client · Built, redesigned Dec 2026</sub>
 
 Browser-based 3D interior design tool for interior designers.
 
