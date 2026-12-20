@@ -18,9 +18,8 @@ I'm Lenny, a Computer Science student at the Catholic University of Eastern Afri
 <sub>Updated 21 Dec 2026</sub>
 
 - **Redesigned** — [Sucre Bushworks](https://sucre-bushworks.vercel.app), the [Gĩkũyũ Translator](https://gikuyu-translate.vercel.app) and [Oppolia](https://oppoliakenya.co.ke) got a fresh look this month
-- **Built** — Atrium, a Kenyan property advisory web app, is feature complete and has a new design
-- **Shipped** — [Idea Quest](https://idea-quest-ruddy.vercel.app), the event-day game for the Youth AI & Innovation Pitchathon in Mombasa
-- **Polishing** — [Akibora](https://www.smartchama.tech) and [Saka](https://sakahapa.app)
+- **Started** — Arrakis Arena, a Dune-themed games platform with nine playable games, and sandwalker, a small browser driver in Rust
+- **Built** — Atrium (new design). **Shipped** — [Idea Quest](https://idea-quest-ruddy.vercel.app) for the Youth AI & Innovation Pitchathon; polishing [Akibora](https://www.smartchama.tech) and [Saka](https://sakahapa.app)
 - **Studying** — December exams: AI, statistics, computer architecture, OOP and cloud computing
 
 ## Selected work
@@ -236,6 +235,10 @@ Camping gear, Kenyan campsites and guided trips, with an inquiry basket sent ove
 <sub>Work in progress. Most of these repositories are private, so they don't show on my profile; <a href="mailto:lennykidavik@gmail.com?subject=Walkthrough%20request">ask me for a walkthrough</a>.</sub>
 
 **Saka for Android** — a 1–2 MB app that opens Saka full-screen and shares the website's database, for phones with little storage.
+
+**Arrakis Arena** — learn chess, Go, Sudoku, Reversi and more the way Paul Atreides would: laws, how masters think, drills and a playable board for each, with strong C++ and Rust engines planned through 2027.
+
+**sandwalker** — a small Playwright-style browser driver in Rust over the Chrome DevTools Protocol; phase 0 launches Chrome, navigates, runs JS and screenshots.
 
 **[SakaKeja](https://github.com/chillyreward/Sakakeja)** — university group project: an off-campus hostel finder for students, Python backend on MySQL.
 
