@@ -236,9 +236,11 @@ Camping gear, Kenyan campsites and guided trips, with an inquiry basket sent ove
 
 **Saka for Android** — a 1–2 MB app that opens Saka full-screen and shares the website's database, for phones with little storage.
 
-**Arrakis Arena** — learn chess, Go, Sudoku, Reversi and more the way Paul Atreides would: laws, how masters think, drills and a playable board for each, with strong C++ and Rust engines planned through 2027.
+<a href="https://arrakis-arena.vercel.app"><img src="./assets/work/arrakis-arena.jpg" width="50%" alt="Arrakis Arena home page: Learn the way Paul learned the desert"></a>
 
-**sandwalker** — a small Playwright-style browser driver in Rust over the Chrome DevTools Protocol; phase 0 launches Chrome, navigates, runs JS and screenshots.
+**[Arrakis Arena](https://arrakis-arena.vercel.app)** — my own place to learn board and logic games and French, framed through *Dune*. Nine playable games, a French path with spaced repetition and a verb conjugation drill, and it installs on a phone and works offline. Next: a teacher and correction layer for every game, a diary, and Rust and C++ engines through 2027. [Code](https://github.com/chillyreward/Arrakis-Arena)
+
+**[sandwalker](https://github.com/chillyreward/-Sandwalker)** — a small Playwright-style browser driver in Rust over the Chrome DevTools Protocol. Locators wait until an element is visible, enabled and uncovered before they click or fill; it has integration tests and CI. Async, a test runner and Firefox are next.
 
 **[SakaKeja](https://github.com/chillyreward/Sakakeja)** — university group project: an off-campus hostel finder for students, Python backend on MySQL.
 
@@ -246,7 +248,7 @@ Camping gear, Kenyan campsites and guided trips, with an inquiry basket sent ove
 <tr>
 <td width="50%" valign="top">
 
-<img src="./assets/work/atrium.svg" width="100%" alt="Atrium: survey contour lines around a courtyard plan">
+<img src="./assets/work/atrium.jpg" width="100%" alt="Atrium home page: Property advice, verified, with a featured listing and a search bar">
 
 ### Atrium
 <sub>Client · Built, redesigned Dec 2026</sub>
