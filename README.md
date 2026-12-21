@@ -18,7 +18,7 @@ I'm Lenny, a Computer Science student at the Catholic University of Eastern Afri
 <sub>Updated 21 Dec 2026</sub>
 
 - **Redesigned** — [Sucre Bushworks](https://sucre-bushworks.vercel.app), the [Gĩkũyũ Translator](https://gikuyu-translate.vercel.app) and [Oppolia](https://oppoliakenya.co.ke) got a fresh look this month
-- **Started** — Arrakis Arena, a Dune-themed games platform with nine playable games, and sandwalker, a small browser driver in Rust
+- **Started** — [Arrakis Arena](https://arrakis-arena.vercel.app), a Dune-themed games platform with nine playable games, and [sandwalker](https://github.com/chillyreward/-Sandwalker), a small browser driver in Rust
 - **Built** — Atrium (new design). **Shipped** — [Idea Quest](https://idea-quest-ruddy.vercel.app) for the Youth AI & Innovation Pitchathon; polishing [Akibora](https://www.smartchama.tech) and [Saka](https://sakahapa.app)
 - **Studying** — December exams: AI, statistics, computer architecture, OOP and cloud computing
 
