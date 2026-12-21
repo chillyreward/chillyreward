@@ -330,11 +330,11 @@ Second place, again with **SmartChama**.
   Do not edit between the two markers; the workflow overwrites it.
 -->
 <!--START_SECTION:activity-->
-- [DunePortfolio](https://github.com/chillyreward/DunePortfolio) <sub>· updated 6 Dec 2026</sub>
-- [SmartChama](https://github.com/chillyreward/SmartChama) — SmartChama: A PWA digital ledger for Kenyan Chamas built with Next.js and Firebase. <sub>· updated 6 Dec 2026</sub>
-- [SmartChama-Mobile](https://github.com/chillyreward/SmartChama-Mobile) <sub>· updated 6 Dec 2026</sub>
-- [Sakakeja](https://github.com/chillyreward/Sakakeja) <sub>· updated 30 Nov 2026</sub>
-- [New-translator](https://github.com/chillyreward/New-translator) <sub>· updated 29 Jun 2026</sub>
+- [Arrakis-Arena](https://github.com/chillyreward/Arrakis-Arena) <sub>· updated 21 Dec 2026</sub>
+- [planwright](https://github.com/chillyreward/planwright) <sub>· updated 21 Dec 2026</sub>
+- [-Sandwalker](https://github.com/chillyreward/-Sandwalker) <sub>· updated 21 Dec 2026</sub>
+- [New-Opploia](https://github.com/chillyreward/New-Opploia) <sub>· updated 21 Dec 2026</sub>
+- [DunePortfolio](https://github.com/chillyreward/DunePortfolio) <sub>· updated 21 Dec 2026</sub>
 <!--END_SECTION:activity-->
 
 ## Across the sand
