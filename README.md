@@ -1,3 +1,15 @@
+<!--
+  You opened the raw README. Respect.
+
+            ___
+         .-'   '-.
+        /  o   o  \      the maker
+       |  .-----.  |     is under this page
+        \ '-----' /
+  ~~~~~~'-.___.-'~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+  Reward for reading source: open https://kidavi.me on a laptop and type the name of the desert mouse.
+-->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
   <img src="./assets/banner-light.svg" width="100%" alt="KIDAVI. Lenny Kidavi, developer and product builder, Nairobi.">
@@ -23,8 +35,8 @@ I'm Lenny, a Computer Science student at the Catholic University of Eastern Afri
 
 - **Shipped** — [Arrakis Arena](https://arrakis-arena.vercel.app) as a real Android app, built by GitHub Actions: sixteen games, French and Spanish, and a school scoreboard that turns my marks into a GPA
 - **Rebuilt** — [my CV](https://kidavi.me/cv): two pages, a QR code, a contact card you can save, and the same CV as [JSON Resume](https://kidavi.me/cv.json)
-- **Redesigned** — [Sucre Bushworks](https://sucre-bushworks.vercel.app), the [Gĩkũyũ Translator](https://gikuyu-translate.vercel.app), [Oppolia](https://oppoliakenya.co.ke) and Atrium; polishing [Akibora](https://www.smartchama.tech) and [Saka](https://sakahapa.app)
-- **Watching** — *Dune: Part Three*, out since 18 December. [kidavi.me](https://kidavi.me) has something new for it: open it on a laptop and type `messiah`
+- **Shipped** — [Saka for Android](https://sakahapa.app/app), a tiny app you install straight from the website; redesigns of [Sucre Bushworks](https://sucre-bushworks.vercel.app), the [Gĩkũyũ Translator](https://gikuyu-translate.vercel.app), [Oppolia](https://oppoliakenya.co.ke) and Atrium
+- **Watching** — *Dune: Part Three*, out since 18 December. [kidavi.me](https://kidavi.me) now hides five secrets for it (hints at the very bottom of this page)
 
 ## Selected work
 
@@ -254,11 +266,11 @@ And one that isn't on the list. You'll find it.
 
 <sub>Work in progress. Most of these repositories are private, so they don't show on my profile; <a href="mailto:lennykidavik@gmail.com?subject=Walkthrough%20request">ask me for a walkthrough</a>.</sub>
 
-**Saka for Android** — a 1–2 MB app that opens Saka full-screen and shares the website's database, for phones with little storage.
+**[Saka for Android](https://sakahapa.app/app)** — a tiny app (under 200 KB) that opens Saka full-screen. GitHub Actions builds and signs it, and the website serves the download. Google Play is next.
 
 <a href="https://arrakis-arena.vercel.app"><img src="./assets/work/arrakis-arena.jpg" width="50%" alt="Arrakis Arena home page: Learn the way Paul learned the desert"></a>
 
-**[Arrakis Arena](https://arrakis-arena.vercel.app)** — my own place to learn board and logic games, French and Spanish, framed through *Dune*. Sixteen playable games (Scrabble with an anchor-square move finder, Mahjong deals that are always solvable), spaced repetition, a diary, and a school scoreboard that turns my marks into a GPA. It ships as an Android app built by GitHub Actions, and as a web app that works offline. [Download the app](https://github.com/chillyreward/Arrakis-Arena/releases/latest/download/arrakis-arena.apk) · [Code](https://github.com/chillyreward/Arrakis-Arena)
+**[Arrakis Arena](https://arrakis-arena.vercel.app)** — my own place to learn board and logic games, French and Spanish, framed through *Dune*. Sixteen playable games (Scrabble with an anchor-square move finder, Mahjong deals that are always solvable), spaced repetition, a plain how-to-play guide above every board, a diary, and a school scoreboard that turns my marks into a GPA. It ships as an Android app built by GitHub Actions, and as a web app that works offline. [Download the app](https://github.com/chillyreward/Arrakis-Arena/releases/latest/download/arrakis-arena.apk) · [Code](https://github.com/chillyreward/Arrakis-Arena)
 
 **[sandwalker](https://github.com/chillyreward/-Sandwalker)** — a small Playwright-style browser driver in Rust over the Chrome DevTools Protocol. Locators wait until an element is visible, enabled and uncovered before they click or fill; it now has a sync and an async API, a test runner with traces, and a Firefox backend over WebDriver BiDi.
 
@@ -316,7 +328,7 @@ Browser-based 3D interior design tool for interior designers.
 <sub>What I can see from here. Plans, not promises.</sub>
 
 - **Arrakis Arena** — a teacher that explains every move, then game engines in Rust and C++ through 2027
-- **Saka** — the Android app, small enough for phones with little storage
+- **Saka** — the Android app on Google Play
 - **Machine learning** — PyTorch, and the statistics and probability underneath it
 
 ## Recognition
@@ -385,3 +397,18 @@ Second place, again with **SmartChama**.
 </picture>
 
 <p align="center"><sub><i>Fear is the mind-killer.</i> — Frank Herbert, <i>Dune</i></sub></p>
+
+<details>
+<summary><sub>You read to the very end. Open this.</sub></summary>
+<br>
+
+[kidavi.me](https://kidavi.me) hides five secrets. Riddles, not instructions:
+
+1. Call the maker by its desert name.
+2. See ahead the way a blind emperor does.
+3. Say the name of the little mouse whose shadow sits on the second moon.
+4. Ask for the one thing every house on that planet wants.
+5. An old cheat code from old game consoles folds the distance between two pages.
+
+Press <kbd>?</kbd> on the site to see how many you have found. On a phone: triple-tap a section's margin marker, or the giant name at the bottom.
+</details>

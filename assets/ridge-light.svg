@@ -1,1 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 48" width="1200" height="48" aria-hidden="true"><path d="M0 40 C 180 40, 260 12, 420 12 S 640 36, 760 34 S 960 6, 1080 8 S 1170 30, 1200 32" fill="none" stroke="#574E40" stroke-width="1.5" stroke-linecap="round"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 48" width="1200" height="48" aria-hidden="true">
+<style>@media (prefers-reduced-motion: reduce){.w{display:none}}</style>
+<path id="r" d="M0 40 C 180 40, 260 12, 420 12 S 640 36, 760 34 S 960 6, 1080 8 S 1170 30, 1200 32" fill="none" stroke="#574E40" stroke-width="1.5" stroke-linecap="round"/>
+<use class="w" href="#r" fill="none" stroke="#1E45C8" stroke-width="4" stroke-linecap="round" stroke-dasharray="54 1400" stroke-dashoffset="54">
+<animate attributeName="stroke-dashoffset" dur="14s" repeatCount="indefinite" values="54;-1290;-1290" keyTimes="0;0.8;1"/>
+<animate attributeName="opacity" dur="14s" repeatCount="indefinite" values="0;1;1;0;0" keyTimes="0;0.05;0.74;0.8;1"/>
+</use>
+</svg>
