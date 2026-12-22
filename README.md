@@ -260,7 +260,7 @@ And one that isn't on the list. You'll find it.
 
 **[Arrakis Arena](https://arrakis-arena.vercel.app)** — my own place to learn board and logic games, French and Spanish, framed through *Dune*. Sixteen playable games (Scrabble with an anchor-square move finder, Mahjong deals that are always solvable), spaced repetition, a diary, and a school scoreboard that turns my marks into a GPA. It ships as an Android app built by GitHub Actions, and as a web app that works offline. [Download the app](https://github.com/chillyreward/Arrakis-Arena/releases/latest/download/arrakis-arena.apk) · [Code](https://github.com/chillyreward/Arrakis-Arena)
 
-**[sandwalker](https://github.com/chillyreward/-Sandwalker)** — a small Playwright-style browser driver in Rust over the Chrome DevTools Protocol. Locators wait until an element is visible, enabled and uncovered before they click or fill; it has integration tests and CI. Async, a test runner and Firefox are next.
+**[sandwalker](https://github.com/chillyreward/-Sandwalker)** — a small Playwright-style browser driver in Rust over the Chrome DevTools Protocol. Locators wait until an element is visible, enabled and uncovered before they click or fill; it now has a sync and an async API, a test runner with traces, and a Firefox backend over WebDriver BiDi.
 
 **[SakaKeja](https://github.com/chillyreward/Sakakeja)** — university group project: an off-campus hostel finder for students, Python backend on MySQL.
 
@@ -316,7 +316,6 @@ Browser-based 3D interior design tool for interior designers.
 <sub>What I can see from here. Plans, not promises.</sub>
 
 - **Arrakis Arena** — a teacher that explains every move, then game engines in Rust and C++ through 2027
-- **sandwalker** — async, a test runner, and Firefox
 - **Saka** — the Android app, small enough for phones with little storage
 - **Machine learning** — PyTorch, and the statistics and probability underneath it
 
