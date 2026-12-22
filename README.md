@@ -331,9 +331,9 @@ Second place, again with **SmartChama**.
 -->
 <!--START_SECTION:activity-->
 - [Arrakis-Arena](https://github.com/chillyreward/Arrakis-Arena) <sub>· updated 21 Dec 2026</sub>
-- [planwright](https://github.com/chillyreward/planwright) <sub>· updated 21 Dec 2026</sub>
+- [Sucre-Bushworks](https://github.com/chillyreward/Sucre-Bushworks) <sub>· updated 21 Dec 2026</sub>
+- [New-translator](https://github.com/chillyreward/New-translator) <sub>· updated 21 Dec 2026</sub>
 - [-Sandwalker](https://github.com/chillyreward/-Sandwalker) <sub>· updated 21 Dec 2026</sub>
-- [New-Opploia](https://github.com/chillyreward/New-Opploia) <sub>· updated 21 Dec 2026</sub>
 - [DunePortfolio](https://github.com/chillyreward/DunePortfolio) <sub>· updated 21 Dec 2026</sub>
 <!--END_SECTION:activity-->
 
