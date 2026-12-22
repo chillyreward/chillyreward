@@ -2,12 +2,16 @@
   <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
   <img src="./assets/banner-light.svg" width="100%" alt="KIDAVI. Lenny Kidavi, developer and product builder, Nairobi.">
 </picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/worm-dark.svg">
+  <img src="./assets/worm-light.svg" width="100%" alt="A sandworm rises out of the dunes and dives back under, while a thumper beats in the sand.">
+</picture>
 
 I'm Lenny, a Computer Science student at the Catholic University of Eastern Africa and a freelance full-stack developer in Nairobi. I design and build web products end to end, from the Figma file to the deployed app, and I'm working toward machine learning engineering.
 
 **[Portfolio](https://kidavi.me)** · [LinkedIn](https://www.linkedin.com/in/lenny-kidavi-4693ba355) · [Email](mailto:lennykidavik@gmail.com) · [Fiverr](https://www.fiverr.com/lennynavwani) · [X](https://x.com/Lenny_kidavi) · [CV](https://kidavi.me/cv)
 
-<sub>Jump to: [Now](#now) · [Selected work](#selected-work) · [Being built](#being-built) · [Recognition](#recognition) · [Toolkit](#toolkit) · [Across the sand](#across-the-sand)</sub>
+<sub>Jump to: [Now](#now) · [Selected work](#selected-work) · [Being built](#being-built) · [Prescience](#prescience) · [Recognition](#recognition) · [Toolkit](#toolkit) · [Across the sand](#across-the-sand)</sub>
 
 <!--
   NOW: the only section meant to change often.
@@ -15,12 +19,12 @@ I'm Lenny, a Computer Science student at the Catholic University of Eastern Afri
 -->
 ## Now
 
-<sub>Updated 21 Dec 2026</sub>
+<sub>Updated 23 Dec 2026</sub>
 
-- **Redesigned** — [Sucre Bushworks](https://sucre-bushworks.vercel.app), the [Gĩkũyũ Translator](https://gikuyu-translate.vercel.app) and [Oppolia](https://oppoliakenya.co.ke) got a fresh look this month
-- **Started** — [Arrakis Arena](https://arrakis-arena.vercel.app), a Dune-themed games platform with nine playable games, and [sandwalker](https://github.com/chillyreward/-Sandwalker), a small browser driver in Rust
-- **Built** — Atrium (new design). **Shipped** — [Idea Quest](https://idea-quest-ruddy.vercel.app) for the Youth AI & Innovation Pitchathon; polishing [Akibora](https://www.smartchama.tech) and [Saka](https://sakahapa.app)
-- **Studying** — December exams: AI, statistics, computer architecture, OOP and cloud computing
+- **Shipped** — [Arrakis Arena](https://arrakis-arena.vercel.app) as a real Android app, built by GitHub Actions: sixteen games, French and Spanish, and a school scoreboard that turns my marks into a GPA
+- **Rebuilt** — [my CV](https://kidavi.me/cv): two pages, a QR code, a contact card you can save, and the same CV as [JSON Resume](https://kidavi.me/cv.json)
+- **Redesigned** — [Sucre Bushworks](https://sucre-bushworks.vercel.app), the [Gĩkũyũ Translator](https://gikuyu-translate.vercel.app), [Oppolia](https://oppoliakenya.co.ke) and Atrium; polishing [Akibora](https://www.smartchama.tech) and [Saka](https://sakahapa.app)
+- **Watching** — *Dune: Part Three*, out since 18 December. [kidavi.me](https://kidavi.me) has something new for it: open it on a laptop and type `messiah`
 
 ## Selected work
 
@@ -228,7 +232,23 @@ Camping gear, Kenyan campsites and guided trips, with an inquiry basket sent ove
 
 <sub>Also: **[Idea Quest](https://idea-quest-ruddy.vercel.app)**, a story game that walked teen squads through an AI pitchathon in Mombasa (seven Kenyan heroes, six missions, works offline, live host dashboard).</sub>
 
-<sub>And **[this portfolio](https://kidavi.me)** ([code](https://github.com/chillyreward/DunePortfolio)): my site, built on an original design system inspired by Frank Herbert's *Dune*, sand by day and Giedi Prime by night.</sub>
+<sub>And **[this portfolio](https://kidavi.me)** ([code](https://github.com/chillyreward/DunePortfolio)): my site, built on an original design system inspired by Frank Herbert's *Dune*, sand by day and Giedi Prime by night. It reads well to machines too: [cv.json](https://kidavi.me/cv.json), [a contact card](https://kidavi.me/lenny-kidavi.vcf) and [llms.txt](https://kidavi.me/llms.txt).</sub>
+
+<details>
+<summary><sub><b>Keyboard on kidavi.me</b></sub></summary>
+<br>
+
+| Keys | Goes to |
+| --- | --- |
+| <kbd>g</kbd> <kbd>w</kbd> | Work |
+| <kbd>g</kbd> <kbd>a</kbd> | About |
+| <kbd>g</kbd> <kbd>c</kbd> | CV |
+| <kbd>g</kbd> <kbd>k</kbd> | Contact |
+| <kbd>Ctrl</kbd> <kbd>K</kbd> | Search |
+| <kbd>?</kbd> | The full list |
+
+And one that isn't on the list. You'll find it.
+</details>
 
 ## Being built
 
@@ -238,7 +258,7 @@ Camping gear, Kenyan campsites and guided trips, with an inquiry basket sent ove
 
 <a href="https://arrakis-arena.vercel.app"><img src="./assets/work/arrakis-arena.jpg" width="50%" alt="Arrakis Arena home page: Learn the way Paul learned the desert"></a>
 
-**[Arrakis Arena](https://arrakis-arena.vercel.app)** — my own place to learn board and logic games and French, framed through *Dune*. Nine playable games, a French path with spaced repetition and a verb conjugation drill, and it installs on a phone and works offline. Next: a teacher and correction layer for every game, a diary, and Rust and C++ engines through 2027. [Code](https://github.com/chillyreward/Arrakis-Arena)
+**[Arrakis Arena](https://arrakis-arena.vercel.app)** — my own place to learn board and logic games, French and Spanish, framed through *Dune*. Sixteen playable games (Scrabble with an anchor-square move finder, Mahjong deals that are always solvable), spaced repetition, a diary, and a school scoreboard that turns my marks into a GPA. It ships as an Android app built by GitHub Actions, and as a web app that works offline. [Download the app](https://github.com/chillyreward/Arrakis-Arena/releases/latest/download/arrakis-arena.apk) · [Code](https://github.com/chillyreward/Arrakis-Arena)
 
 **[sandwalker](https://github.com/chillyreward/-Sandwalker)** — a small Playwright-style browser driver in Rust over the Chrome DevTools Protocol. Locators wait until an element is visible, enabled and uncovered before they click or fill; it has integration tests and CI. Async, a test runner and Firefox are next.
 
@@ -290,6 +310,15 @@ Browser-based 3D interior design tool for interior designers.
 </td>
 </tr>
 </table>
+
+## Prescience
+
+<sub>What I can see from here. Plans, not promises.</sub>
+
+- **Arrakis Arena** — a teacher that explains every move, then game engines in Rust and C++ through 2027
+- **sandwalker** — async, a test runner, and Firefox
+- **Saka** — the Android app, small enough for phones with little storage
+- **Machine learning** — PyTorch, and the statistics and probability underneath it
 
 ## Recognition
 
