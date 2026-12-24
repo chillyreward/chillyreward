@@ -370,11 +370,11 @@ Second place, again with **SmartChama**.
   Do not edit between the two markers; the workflow overwrites it.
 -->
 <!--START_SECTION:activity-->
-- [planwright](https://github.com/chillyreward/planwright) <sub>· updated 23 Dec 2026</sub>
-- [Arrakis-Arena](https://github.com/chillyreward/Arrakis-Arena) <sub>· updated 22 Dec 2026</sub>
-- [EHK-GLOBAL](https://github.com/chillyreward/EHK-GLOBAL) <sub>· updated 22 Dec 2026</sub>
-- [Sucre-Bushworks](https://github.com/chillyreward/Sucre-Bushworks) <sub>· updated 21 Dec 2026</sub>
-- [New-translator](https://github.com/chillyreward/New-translator) <sub>· updated 21 Dec 2026</sub>
+- [Arrakis-Arena](https://github.com/chillyreward/Arrakis-Arena) <sub>· updated 24 Dec 2026</sub>
+- [Sucre-Bushworks](https://github.com/chillyreward/Sucre-Bushworks) <sub>· updated 24 Dec 2026</sub>
+- [ashleys-portfolio](https://github.com/chillyreward/ashleys-portfolio) <sub>· updated 24 Dec 2026</sub>
+- [New-translator](https://github.com/chillyreward/New-translator) <sub>· updated 24 Dec 2026</sub>
+- [New-Opploia](https://github.com/chillyreward/New-Opploia) <sub>· updated 24 Dec 2026</sub>
 <!--END_SECTION:activity-->
 
 ## Across the sand
