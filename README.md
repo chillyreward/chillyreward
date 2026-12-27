@@ -31,10 +31,10 @@ I'm Lenny, a Computer Science student at the Catholic University of Eastern Afri
 -->
 ## Now
 
-<sub>Updated 23 Dec 2026</sub>
+<sub>Updated 27 Dec 2026</sub>
 
+- **Studying** — [ten engineering labs](#being-built) in Python, from city traffic to a robot that knows when it's lost. First versions done with AI help; next I rebuild them myself
 - **Shipped** — [Arrakis Arena](https://arrakis-arena.vercel.app) as a real Android app, built by GitHub Actions: sixteen games, French and Spanish, and a school scoreboard that turns my marks into a GPA
-- **Rebuilt** — [my CV](https://kidavi.me/cv): two pages, a QR code, a contact card you can save, and the same CV as [JSON Resume](https://kidavi.me/cv.json)
 - **Shipped** — [Saka for Android](https://sakahapa.app/app), a tiny app you install straight from the website; redesigns of [Sucre Bushworks](https://sucre-bushworks.vercel.app), the [Gĩkũyũ Translator](https://gikuyu-translate.vercel.app), [Oppolia](https://oppoliakenya.co.ke) and Atrium
 - **Watching** — *Dune: Part Three*, out since 18 December. [kidavi.me](https://kidavi.me) now hides five secrets for it (hints at the very bottom of this page)
 
@@ -271,6 +271,10 @@ And one that isn't on the list. You'll find it.
 <a href="https://arrakis-arena.vercel.app"><img src="./assets/work/arrakis-arena.jpg" width="50%" alt="Arrakis Arena home page: Learn the way Paul learned the desert"></a>
 
 **[Arrakis Arena](https://arrakis-arena.vercel.app)** — my own place to learn board and logic games, French and Spanish, framed through *Dune*. Sixteen playable games (Scrabble with an anchor-square move finder, Mahjong deals that are always solvable), spaced repetition, a plain how-to-play guide above every board, a diary, and a school scoreboard that turns my marks into a GPA. It ships as an Android app built by GitHub Actions, and as a web app that works offline. [Download the app](https://github.com/chillyreward/Arrakis-Arena/releases/latest/download/arrakis-arena.apk) · [Code](https://github.com/chillyreward/Arrakis-Arena)
+
+<img src="./assets/work/engineering-labs.jpg" width="50%" alt="Robot lab: a simulated robot inspecting a concrete floor, seen from above, with possible cracks circled">
+
+**Engineering labs** — ten simulations in Python: city traffic, edge AI, machines that fail, race strategy, water shortages, supplier risk, food markets, payment fraud, an inspection robot and a solar microgrid. Each one compares simple methods with machine learning and says when the simple one wins. All the data is invented. The first versions were built with AI help; next I study them and rebuild each one myself. Private repo.
 
 **[sandwalker](https://github.com/chillyreward/-Sandwalker)** — a small Playwright-style browser driver in Rust over the Chrome DevTools Protocol. Locators wait until an element is visible, enabled and uncovered before they click or fill; it now has a sync and an async API, a test runner with traces, and a Firefox backend over WebDriver BiDi.
 
