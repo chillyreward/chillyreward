@@ -23,7 +23,7 @@ I'm Lenny, a Computer Science student at the Catholic University of Eastern Afri
 
 **[Portfolio](https://kidavi.me)** · [LinkedIn](https://www.linkedin.com/in/lenny-kidavi-4693ba355) · [Email](mailto:lennykidavik@gmail.com) · [Fiverr](https://www.fiverr.com/lennynavwani) · [X](https://x.com/Lenny_kidavi) · [CV](https://kidavi.me/cv)
 
-<sub>Jump to: [Now](#now) · [Selected work](#selected-work) · [Being built](#being-built) · [Prescience](#prescience) · [Recognition](#recognition) · [Toolkit](#toolkit) · [Across the sand](#across-the-sand)</sub>
+<sub>Jump to: [Now](#now) · [Selected work](#selected-work) · [Being built](#being-built) · [Simulations](#simulations) · [Prescience](#prescience) · [Recognition](#recognition) · [Toolkit](#toolkit) · [Across the sand](#across-the-sand)</sub>
 
 <!--
   NOW: the only section meant to change often.
@@ -33,9 +33,9 @@ I'm Lenny, a Computer Science student at the Catholic University of Eastern Afri
 
 <sub>Updated 27 Dec 2026</sub>
 
-- **Studying** — [ten engineering labs](#being-built) in Python, from city traffic to a robot that knows when it's lost. First versions done with AI help; next I rebuild them myself
-- **Shipped** — [Arrakis Arena](https://arrakis-arena.vercel.app) as a real Android app, built by GitHub Actions: sixteen games, French and Spanish, and a school scoreboard that turns my marks into a GPA
-- **Shipped** — [Saka for Android](https://sakahapa.app/app), a tiny app you install straight from the website; redesigns of [Sucre Bushworks](https://sucre-bushworks.vercel.app), the [Gĩkũyũ Translator](https://gikuyu-translate.vercel.app), [Oppolia](https://oppoliakenya.co.ke) and Atrium
+- **Building** — [Planwright](https://kidavi.me/work/planwright), a 3D design tool for interior designers in Rust. Six of eight stages done, the last two in review
+- **Studying** — [ten simulations](#simulations) in Python, from Nairobi traffic to a robot that knows when it's lost. First versions done with AI help; now I rebuild them myself
+- **Shipped** — [Arrakis Arena](https://arrakis-arena.vercel.app) as an Android app, [Saka for Android](https://sakahapa.app/app), and redesigns of [Sucre Bushworks](https://sucre-bushworks.vercel.app), the [Gĩkũyũ Translator](https://gikuyu-translate.vercel.app), [Oppolia](https://oppoliakenya.co.ke) and Atrium
 - **Watching** — *Dune: Part Three*, out since 18 December. [kidavi.me](https://kidavi.me) now hides five secrets for it (hints at the very bottom of this page)
 
 ## Selected work
@@ -272,10 +272,6 @@ And one that isn't on the list. You'll find it.
 
 **[Arrakis Arena](https://arrakis-arena.vercel.app)** — my own place to learn board and logic games, French and Spanish, framed through *Dune*. Sixteen playable games (Scrabble with an anchor-square move finder, Mahjong deals that are always solvable), spaced repetition, a plain how-to-play guide above every board, a diary, and a school scoreboard that turns my marks into a GPA. It ships as an Android app built by GitHub Actions, and as a web app that works offline. [Download the app](https://github.com/chillyreward/Arrakis-Arena/releases/latest/download/arrakis-arena.apk) · [Code](https://github.com/chillyreward/Arrakis-Arena)
 
-<img src="./assets/work/engineering-labs.jpg" width="50%" alt="Robot lab: a simulated robot inspecting a concrete floor, seen from above, with possible cracks circled">
-
-**Engineering labs** — ten simulations in Python: city traffic, edge AI, machines that fail, race strategy, water shortages, supplier risk, food markets, payment fraud, an inspection robot and a solar microgrid. Each one compares simple methods with machine learning and says when the simple one wins. All the data is invented. The first versions were built with AI help; next I study them and rebuild each one myself. Private repo.
-
 **[sandwalker](https://github.com/chillyreward/-Sandwalker)** — a small Playwright-style browser driver in Rust over the Chrome DevTools Protocol. Locators wait until an element is visible, enabled and uncovered before they click or fill; it now has a sync and an async API, a test runner with traces, and a Firefox backend over WebDriver BiDi.
 
 **[SakaKeja](https://github.com/chillyreward/Sakakeja)** — university group project: an off-campus hostel finder for students, Python backend on MySQL.
@@ -305,27 +301,49 @@ Property advisory web app for a Kenyan client, priced in KES.
 </td>
 <td width="50%" valign="top">
 
-<img src="./assets/work/planwright.svg" width="100%" alt="Planwright: a floor plan on a millimetre grid">
+<a href="https://kidavi.me/work/planwright"><img src="./assets/work/planwright.jpg" width="100%" alt="Planwright: a two-bedroom flat as a floor plan on the left and in 3D on the right"></a>
 
 ### Planwright
-<sub>Client · Built, redesigned Dec 2026</sub>
+<sub>Client · Six of eight stages done</sub>
 
-Browser-based 3D interior design tool for interior designers.
+3D design tool for interior designers, in Rust, for desktop and the browser.
+
+<sub>Rust · WebAssembly · egui · wgpu</sub><br>
+[Case study](https://kidavi.me/work/planwright) · [Code](https://github.com/chillyreward/planwright)
 
 <details>
 <summary><b>Scope</b></summary>
 <br>
 
-- Precise 2D floor-plan editor, every value in millimetres
-- 3D walkthrough generated from the same design document
-- Parametric cabinets, drawings and cut lists; AI features in later phases
-
-<sub>Next.js 14 · TypeScript · Supabase · later React Three Fiber</sub>
+- Floor plans in whole millimetres, with a 3D view you can turn or walk through
+- Cabinets that resize, down to every panel and hinge hole
+- Exports: PDF drawing set, DXF for CAD, glTF for 3D
+- Cut list, sheet layouts, bill of materials and a quote
+- In review: automation, and sharing a design by link. Not online yet
 </details>
 
 </td>
 </tr>
 </table>
+
+## Simulations
+
+<sub>Ten questions, each answered by building a small invented world in Python and comparing simple methods with machine learning. <b>All the data is invented</b>, so these are results about methods, not facts about the real world. The first versions were built with AI help; I'm now studying each one and rebuilding it myself. Private repositories.</sub>
+
+<img src="./assets/work/simulations.jpg" width="50%" alt="A simulated robot inspecting a concrete floor, seen from above, with possible cracks circled">
+
+| Project | Question | What it found |
+|---|---|---|
+| **Nairobi mobility** | Who should fetch which passenger when drivers are scarce? | Matching everyone together cut the average wait from 22 minutes to 10 |
+| **Edge computing** | Should a phone do the work itself or ask a bigger computer? | A simple rule got 91% of the possible gain and beat deep reinforcement learning |
+| **Machine maintenance** | Can vibration warn you before a bearing fails? | Yes. But a model that scored 76% fell to 41% on machines it had never met |
+| **Race strategy** | When should a racing car stop for new tyres? | Learning the tyres during the race lands 1 second behind perfect knowledge |
+| **Water sharing** | Who gets water in a dry year? | A forecast helps only if the plan uses the chance of drought, not the average |
+| **Supplier risk** | One supplier fails. Who else stops? | A popular network score found none of the five worst suppliers |
+| **Food supply** | Sell the maize today, or wait? | The bag decides: waiting earned 17% in sealed bags and lost 8% in ordinary ones |
+| **Payment fraud** | Which of today's payments should a person check? | Ranking by chance times amount saved 54% of the money, against 27% by hand |
+| **Inspection robot** | How does a robot know that it is lost? | Blinded, it crashed 10 times out of 10. With a safety layer, never |
+| **Solar and batteries** | When is clever battery control worth it? | Only when the price changes during the day |
 
 ## Prescience
 
@@ -363,7 +381,7 @@ Second place, again with **SmartChama**.
 ## Toolkit
 
 **Ship with** &nbsp; TypeScript · Next.js · React · Tailwind CSS · Supabase · PostgreSQL · Zustand · TanStack Query · Vitest · Playwright · Vercel · Figma<br>
-**Also used** &nbsp; Solidity · Firebase · PostGIS · MapLibre · Spotify Web API · Gemini API · Python · Java · C · Docker · Git<br>
+**Also used** &nbsp; Solidity · Firebase · PostGIS · MapLibre · Spotify Web API · Gemini API · Python · Rust · Java · C · Docker · Git<br>
 **Learning** &nbsp; PyTorch · statistics and probability for ML
 
 ## Recent activity
